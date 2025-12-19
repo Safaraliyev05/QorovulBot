@@ -1,0 +1,47 @@
+.cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.card {
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+}
+
+.rasm {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    transform: translate(250px, -150px);
+}
+
+.rasm img {
+    animation: rasim;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rasim {
+    0% {
+        width: 100px;
+        height: 100px;
+    }
+
+    50% {
+        transform: rotate(30deg);
+    }
+    100%{
+        transform: rotate(0deg) ;
+    }
+}

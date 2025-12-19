@@ -1,0 +1,25 @@
+div {
+    width: 300px;
+    height: 300px;
+    box-shadow: 10px 10px 10px black;
+    background-color: gray;
+    border-radius: 50%;
+    animation: abbos;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes abbos {
+    0% {
+        background-color: gray;
+    }
+
+    50% {
+        background-color: white;
+    }
+
+    100% {
+        background-color: gray;
+    }
+}
+ 
